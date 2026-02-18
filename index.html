@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>NutriLife - Eat Better, Live Longer</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#4CAF50", // Vibrant Green
+            secondary: "#FF9800", // Warm Orange
+            "background-light": "#FDFCFB",
+            "background-dark": "#121212",
+            accent: "#8B5E3C", // Wood tone
+          },
+          fontFamily: {
+            display: ["Playfair Display", "serif"],
+            sans: ["Inter", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.75rem",
+            'xl': '1.5rem',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .wood-texture {
+      background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCbrKhT9fRochLAhjvI-o0WXH9dUqFTqc5TU2y2WmE0IsE1PgYlua3-PHjf4DUbegjD-mBnTnvkiFCzNJ0gThMWIXDNjY06WfDZFEFFsDQY5phoOHolF2SE8XJEFsGr2BgHDSDHAFIlvFpuiT7-dTtxV8Kbe3ImRs6QlBy9COI6zanJLMdof2E2pltvBbAMo3OjhRZy8tsPCoJm-e_hKkFJBKOeogYavxnh4ayXbCCtsx2mvm7Y71gbVIIORkG9TMGZUZBIwe6dDls)
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-100 font-sans transition-colors duration-300">
+  <header
+    class="fixed w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md border-b border-gray-100 dark:border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="material-icons-outlined text-primary text-3xl">restaurant</span>
+        <span class="font-display text-2xl font-bold tracking-tight">NutriLife</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-8 font-medium">
+        <a class="hover:text-primary transition-colors" href="#how-it-works">How it Works</a>
+        <a class="hover:text-primary transition-colors" href="#recipes">Recipes</a>
+        <a class="hover:text-primary transition-colors" href="#plans">Plans</a>
+        <a class="bg-primary text-white px-6 py-2.5 rounded-full hover:bg-green-600 transition-all shadow-lg shadow-primary/20"
+          href="#">Get Started</a>
+      </nav>
+      <button class="md:hidden material-icons-outlined">menu</button>
+    </div>
+  </header>
+  <main>
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="relative z-10">
+          <span class="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary font-semibold text-sm mb-6">Your
+            Personal Wellness Companion</span>
+          <h1 class="font-display text-5xl lg:text-7xl font-bold leading-tight mb-6">
+            Eat Better, <br />
+            <span class="text-primary italic">Live Longer</span>
+          </h1>
+          <p class="text-lg text-gray-600 dark:text-gray-400 mb-10 max-w-lg leading-relaxed">
+            Ditch the guesswork. Personalized meal planning, smart nutrition tracking, and chef-curated recipes designed
+            for your unique body and lifestyle.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <button
+              class="bg-primary text-white px-8 py-4 rounded-xl font-semibold text-lg hover:scale-105 transition-transform shadow-xl shadow-primary/30">Start
+              Your Journey</button>
+            <button
+              class="flex items-center justify-center gap-2 border-2 border-gray-200 dark:border-zinc-700 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-50 dark:hover:bg-zinc-900 transition-colors">
+              <span class="material-icons-outlined">play_circle</span>
+              See How It Works
+            </button>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="absolute -top-20 -right-20 w-96 h-96 bg-secondary/10 rounded-full blur-3xl"></div>
+          <div class="absolute -bottom-20 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+          <div
+            class="relative rounded-3xl overflow-hidden shadow-2xl border-8 border-white dark:border-zinc-800 rotate-2 hover:rotate-0 transition-transform duration-500">
+            <img alt="Healthy grilled salmon with vibrant vegetables" class="w-full h-auto object-cover"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4Bp1PXTgXO-EKOgDoJTDoM2hg325ot4DQTLL0tX9PUJ5Do-_dvqON_YPDbG1IhSWDhZ-WvPUgPJR-8r-Kck6midfbzmyOQBMIVHw3-A1QtyGjw7KNM7BeZ4dz8v3CH1AVYkMTnaJTgAr7OQwpDNMRcGkYoZNDpnbkqcG5EiTzbRTd5Beye9eYtatw9KeAZsUALKOYso1qrdN5lWEOC4gWR0ZSBbT09hkBIhSc8t4QyZ8d5klnbeCZDPpqDG5LUpLm8octiolj4Os" />
+          </div>
+          <div
+            class="absolute -bottom-6 -left-6 bg-white dark:bg-zinc-900 p-4 rounded-2xl shadow-xl border border-gray-100 dark:border-zinc-800 flex items-center gap-4 animate-bounce hover:animate-none">
+            <div class="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center">
+              <span class="material-icons-outlined text-primary">check_circle</span>
+            </div>
+            <div>
+              <p class="text-xs text-gray-500 dark:text-gray-400">Daily Goal Reached</p>
+              <p class="font-bold">1,840 kcal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-24 bg-gray-50 dark:bg-zinc-900/50" id="how-it-works">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <h2 class="font-display text-4xl font-bold mb-4">Simplicity in Every Bite</h2>
+          <p class="text-gray-600 dark:text-gray-400">We take the complexity out of healthy eating so you can focus on
+            enjoying your meals and feeling great.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white dark:bg-zinc-800 p-8 rounded-2xl shadow-sm border border-gray-100 dark:border-zinc-700 hover:shadow-md transition-shadow">
+            <div class="w-14 h-14 bg-orange-100 dark:bg-orange-900/30 rounded-xl flex items-center justify-center mb-6">
+              <span class="material-icons-outlined text-secondary">calendar_today</span>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Custom Meal Plans</h3>
+            <p class="text-gray-600 dark:text-gray-400">Weekly menus tailored to your dietary preferences, allergies,
+              and fitness goals.</p>
+          </div>
+          <div
+            class="bg-white dark:bg-zinc-800 p-8 rounded-2xl shadow-sm border border-gray-100 dark:border-zinc-700 hover:shadow-md transition-shadow">
+            <div class="w-14 h-14 bg-green-100 dark:bg-green-900/30 rounded-xl flex items-center justify-center mb-6">
+              <span class="material-icons-outlined text-primary">bar_chart</span>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Precision Tracking</h3>
+            <p class="text-gray-600 dark:text-gray-400">Log your meals effortlessly and monitor your macros with our
+              intelligent recognition system.</p>
+          </div>
+          <div
+            class="bg-white dark:bg-zinc-800 p-8 rounded-2xl shadow-sm border border-gray-100 dark:border-zinc-700 hover:shadow-md transition-shadow">
+            <div class="w-14 h-14 bg-blue-100 dark:bg-blue-900/30 rounded-xl flex items-center justify-center mb-6">
+              <span class="material-icons-outlined text-blue-500">shopping_cart</span>
+            </div>
+            <h3 class="text-xl font-bold mb-3">Smart Shopping</h3>
+            <p class="text-gray-600 dark:text-gray-400">Automatically generated grocery lists that make your store
+              visits faster and waste-free.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-24" id="recipes">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div>
+            <h2 class="font-display text-4xl font-bold mb-4">Recipes for Every Cravings</h2>
+            <p class="text-gray-600 dark:text-gray-400">Explore over 2,000+ nutritionist-approved recipes.</p>
+          </div>
+          <div class="flex gap-2">
+            <button
+              class="p-2 rounded-full border border-gray-200 dark:border-zinc-700 hover:bg-gray-100 dark:hover:bg-zinc-800 transition-colors">
+              <span class="material-icons-outlined">chevron_left</span>
+            </button>
+            <button
+              class="p-2 rounded-full border border-gray-200 dark:border-zinc-700 hover:bg-gray-100 dark:hover:bg-zinc-800 transition-colors">
+              <span class="material-icons-outlined">chevron_right</span>
+            </button>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="group cursor-pointer">
+            <div class="relative aspect-square rounded-2xl overflow-hidden mb-4">
+              <img alt="Fresh Salad Bowl"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_wereqjhohvV_P5yXU581JEhL_0b4phByquOyUWOLRE0YZU7UEzLjjt7sndby61W6OJ7tEDke5YNm7cqkV3bdmDEYIh5Y9viVlRsNitZEiCSEAQtOUB4qF0gH48xkIYOSxBM_tg9tCFMNjyBXcL1QhukiMFYjf0CFdzUQOz0K68LDj1hEF9NnT-Hi2DMRQf-OCltw93IxFORRooOMJaAZJfXai8R_5awvoQ2Grf83FCkmapQ17tvsacdN12S9YyVAQYfOnXMFqbU" />
+              <div
+                class="absolute top-3 right-3 bg-white/90 dark:bg-zinc-900/90 px-2 py-1 rounded-lg text-xs font-bold shadow-sm">
+                15 MIN
+              </div>
+            </div>
+            <h4 class="font-bold text-lg mb-1 group-hover:text-primary transition-colors">Rainbow Harvest Bowl</h4>
+            <div class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+              <span class="flex items-center gap-1"><span
+                  class="material-icons-outlined text-sm text-secondary">local_fire_department</span> 320 kcal</span>
+              <span>•</span>
+              <span>Vegan</span>
+            </div>
+          </div>
+          <div class="group cursor-pointer">
+            <div class="relative aspect-square rounded-2xl overflow-hidden mb-4">
+              <img alt="Wild Salmon with Asparagus"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ6pumcKn9X_C_QddG2Oh9irE7V0jJtxBwfqkJzeeH5WUYjDu4IR5iTUQx0CkNoMhKcC1lMuqB-6S8Jg6BGDrcFAoizkZ1hNzEfWfqBEZ3hev2RA-CGHpyHzsh-OvCvcLi0Tn61ieRPH4yckTZmSaCJg3ejYUlm3M5XxusHBcXt4ggMKrlQkX5t3EzUmjx5dFOGY3zOtdFAdB4NX3vUjGTdCW4BYJLadh2R_Gac7S3m3xHeSho2daFZp9AyEgdLEbSwYwVAfjYcMo" />
+              <div
+                class="absolute top-3 right-3 bg-white/90 dark:bg-zinc-900/90 px-2 py-1 rounded-lg text-xs font-bold shadow-sm">
+                25 MIN
+              </div>
+            </div>
+            <h4 class="font-bold text-lg mb-1 group-hover:text-primary transition-colors">Lemon Herb Atlantic Salmon
+            </h4>
+            <div class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+              <span class="flex items-center gap-1"><span
+                  class="material-icons-outlined text-sm text-secondary">local_fire_department</span> 450 kcal</span>
+              <span>•</span>
+              <span>Keto</span>
+            </div>
+          </div>
+          <div class="group cursor-pointer">
+            <div class="relative aspect-square rounded-2xl overflow-hidden mb-4">
+              <img alt="Avocado Toast"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaSxBNBSPNuUzpAD3cjc6DWxtXV9LXIjtquHl563RMS0JRqcMdjLyXT0tXmOXYAoF7fOyta9uZLOk1iXYCB8YXPdJKzcAOmLNM1YmG1zZ-JJeHx071lu-9TWcgiDjbHW4gSXV5ImaHnU7uB_YqzLk2JvEg1ymsYehJxa7WAEoHjkoomaxgHJgRxEavGzW-defOGufz7BMogdn61hpfS_Eq_4FyZTHrTgJ-ULzGOzgPZJzOv5x3R_3zwe6cM1DEeyuFAaCnO-Oc_cE" />
+              <div
+                class="absolute top-3 right-3 bg-white/90 dark:bg-zinc-900/90 px-2 py-1 rounded-lg text-xs font-bold shadow-sm">
+                10 MIN
+              </div>
+            </div>
+            <h4 class="font-bold text-lg mb-1 group-hover:text-primary transition-colors">Smashed Avocado Deluxe</h4>
+            <div class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+              <span class="flex items-center gap-1"><span
+                  class="material-icons-outlined text-sm text-secondary">local_fire_department</span> 280 kcal</span>
+              <span>•</span>
+              <span>Breakfast</span>
+            </div>
+          </div>
+          <div class="group cursor-pointer">
+            <div class="relative aspect-square rounded-2xl overflow-hidden mb-4">
+              <img alt="Superfood Salad"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0WFT_Yelsvdx0KodC6ZxlQWta530yIjf1_fEiOPi6bnbla8jg4R48pbJ4EJoJGOzsX40OvqVZCPXXgvq0ktFi0lzsEHL_VoRe25zyibggxNPL78moORneYKqHf_aqciSjWCpezRoDPe-ckCP1WXQAZHtmB2Ezx1FLF_zv0qGRODgcBBKpQruZIitUNiNnu2UQJDRP2DgXnULOhenhVeMoLOKoKjfgBmC40uQFKxcx8KP3RA0leaa5__eacTi8Vry2NB7MvwRSQEM" />
+              <div
+                class="absolute top-3 right-3 bg-white/90 dark:bg-zinc-900/90 px-2 py-1 rounded-lg text-xs font-bold shadow-sm">
+                20 MIN
+              </div>
+            </div>
+            <h4 class="font-bold text-lg mb-1 group-hover:text-primary transition-colors">Ancient Grain Superbowl</h4>
+            <div class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+              <span class="flex items-center gap-1"><span
+                  class="material-icons-outlined text-sm text-secondary">local_fire_department</span> 410 kcal</span>
+              <span>•</span>
+              <span>Gluten Free</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="bg-accent/10 dark:bg-accent/5 rounded-[2.5rem] overflow-hidden wood-texture">
+          <div class="px-8 py-16 lg:px-20 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 class="font-display text-4xl lg:text-5xl font-bold mb-6 text-accent dark:text-white">Ready to
+                transform your kitchen?</h2>
+              <p class="text-lg text-gray-700 dark:text-gray-300 mb-10 leading-relaxed">
+                Join 100,000+ others who have changed their lives through better nutrition. Download our app to get your
+                personalized plan today.
+              </p>
+              <div class="flex flex-wrap gap-4">
+                <a class="flex items-center gap-3 bg-black text-white px-6 py-3 rounded-xl hover:bg-gray-900 transition-colors"
+                  href="#">
+                  <span class="material-icons-outlined">apple</span>
+                  <div class="text-left">
+                    <p class="text-[10px] uppercase opacity-70">Download on the</p>
+                    <p class="text-sm font-bold">App Store</p>
+                  </div>
+                </a>
+                <a class="flex items-center gap-3 bg-black text-white px-6 py-3 rounded-xl hover:bg-gray-900 transition-colors"
+                  href="#">
+                  <span class="material-icons-outlined">shop</span>
+                  <div class="text-left">
+                    <p class="text-[10px] uppercase opacity-70">Get it on</p>
+                    <p class="text-sm font-bold">Google Play</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <div class="hidden lg:block relative h-full">
+              <div
+                class="bg-white dark:bg-zinc-900 p-6 rounded-3xl shadow-2xl max-w-sm mx-auto transform translate-y-12 rotate-3 border border-gray-100 dark:border-zinc-800">
+                <div class="w-full h-80 bg-gray-100 dark:bg-zinc-800 rounded-2xl mb-6 overflow-hidden">
+                  <img alt="App interface mockup" class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQdnQxnz0Ide3OETGN-xC12jQnyfplVv10HmyFCyERySlp1l7OE9RvKF8lt8GGQsImGtW_6RFYWqbkZUXRaVRey4CsRWT_MyML4yhZ68s2noNafC410pDzNodbp78CYmsT-Pc_AOrntVZmt37RddP3T3mOnZkhPGDo6OSgNzUlcEUBOF8vYrGx3idrU52w6z3xLKQJ6AvS4knJMF3hiwJTN3voa07dZlk5pTQ5DhODvR6v9G6LjnnH_N2yPlmTHvlqMJaj_vjYuwM" />
+                </div>
+                <div class="space-y-4">
+                  <div class="h-4 bg-gray-200 dark:bg-zinc-700 rounded w-3/4"></div>
+                  <div class="h-4 bg-gray-200 dark:bg-zinc-700 rounded w-1/2"></div>
+                  <div class="h-10 bg-primary rounded-xl"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-white dark:bg-zinc-950 border-t border-gray-100 dark:border-zinc-900 pt-20 pb-10">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-12 mb-16">
+        <div class="col-span-2">
+          <div class="flex items-center gap-2 mb-6">
+            <span class="material-icons-outlined text-primary text-3xl">restaurant</span>
+            <span class="font-display text-2xl font-bold tracking-tight">NutriLife</span>
+          </div>
+          <p class="text-gray-500 dark:text-gray-400 max-w-sm mb-8">
+            Our mission is to make healthy eating accessible, enjoyable, and effortless for everyone, everywhere.
+          </p>
+          <div class="flex gap-4">
+            <a class="w-10 h-10 rounded-full bg-gray-100 dark:bg-zinc-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all"
+              href="#"><span class="material-icons-outlined text-base">facebook</span></a>
+            <a class="w-10 h-10 rounded-full bg-gray-100 dark:bg-zinc-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all"
+              href="#"><span class="material-icons-outlined text-base">camera_alt</span></a>
+            <a class="w-10 h-10 rounded-full bg-gray-100 dark:bg-zinc-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all"
+              href="#"><span class="material-icons-outlined text-base">alternate_email</span></a>
+          </div>
+        </div>
+        <div>
+          <h5 class="font-bold mb-6">Product</h5>
+          <ul class="space-y-4 text-gray-500 dark:text-gray-400">
+            <li><a class="hover:text-primary transition-colors" href="#">Meal Plans</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Recipes</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Nutrition Guide</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold mb-6">Company</h5>
+          <ul class="space-y-4 text-gray-500 dark:text-gray-400">
+            <li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Success Stories</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+          </ul>
+        </div>
+      </div>
+      <div
+        class="border-t border-gray-100 dark:border-zinc-900 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
+        <p>© 2024 NutriLife. All rights reserved.</p>
+        <div class="flex gap-8">
+          <a class="hover:text-primary" href="#">Privacy Policy</a>
+          <a class="hover:text-primary" href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    // Smooth theme detection (optional but nice)
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      document.documentElement.classList.add('dark');
+    }
+  </script>
+
+</body>
+
+</html>
